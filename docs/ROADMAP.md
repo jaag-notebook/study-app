@@ -16,7 +16,7 @@ Start small. Build one piece that proves the idea, use it, then decide what's ne
 - [x] First PR merged (branch → PR → merge)
 - [x] CI: GitHub Actions on PRs (install, typecheck, test)
 - [x] Supabase project + migrations: sources, concepts, cards, reviews (+ RLS)
-- [ ] Edge Function: YouTube URL → Gemini → concepts + cards saved
+- [x] Edge Function: YouTube URL → Gemini → concepts + cards saved
 - [ ] Library screen (videos + status)
 - [ ] Video detail screen (concepts with timestamp links)
 - [ ] Review screen with FSRS
