@@ -15,7 +15,7 @@ Start small. Build one piece that proves the idea, use it, then decide what's ne
 - [x] Expo app in `apps/mobile` running in the browser
 - [x] First PR merged (branch → PR → merge)
 - [x] CI: GitHub Actions on PRs (install, typecheck, test)
-- [ ] Supabase project + migrations: sources, concepts, cards, reviews (+ RLS)
+- [x] Supabase project + migrations: sources, concepts, cards, reviews (+ RLS)
 - [ ] Edge Function: YouTube URL → Gemini → concepts + cards saved
 - [ ] Library screen (videos + status)
 - [ ] Video detail screen (concepts with timestamp links)
